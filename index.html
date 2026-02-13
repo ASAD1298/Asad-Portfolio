@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Asad Sakhi — Web Dev & AI Automation</title>
+  <meta name="description" content="Asad Ansari — Web Developer & AI Automation Specialist. I build modern websites, SaaS chatbots, and time‑saving automations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+          colors: {
+            bg: '#0b0b0f',
+            card: '#12131a',
+            soft: '#a0a3ad',
+            brand: {
+              50:'#fff7ed', 100:'#ffedd5', 200:'#fed7aa', 300:'#fdba74', 400:'#fb923c', 500:'#f97316', 600:'#ea580c', 700:'#c2410c', 800:'#9a3412', 900:'#7c2d12'
+            }
+          },
+          boxShadow: { glow: '0 0 0 1px rgba(249,115,22,.35), 0 10px 35px rgba(249,115,22,.15)'}
+        }
+      },
+      darkMode: 'class'
+    }
+  </script>
+  <meta property="og:title" content="Asad Ansari — Web Dev & AI Automation" />
+  <meta property="og:description" content="Websites, SaaS chatbots, and automations that save hours and grow revenue." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/og-image.jpg" />
+  <meta name="theme-color" content="#0b0b0f" />
+  <style>
+    .grid-auto-fit{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+    .glass{backdrop-filter:saturate(120%) blur(8px);}
+    .fade-up{transform:translateY(20px);opacity:0;transition:opacity .6s ease,transform .6s ease}
+    .fade-up.appear{transform:none;opacity:1}
+    html{scroll-behavior:smooth}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Person",
+    "name":"Asad Ansari",
+    "jobTitle":"Web Developer & AI Automation Specialist",
+    "url":"https://your-domain.com",
+    "sameAs":["https://www.linkedin.com/in/YOUR-USERNAME","https://github.com/YOUR-USERNAME"],
+    "knowsAbout":["WordPress","Laravel","Tailwind","AI Chatbots","n8n","Zapier","AWS","Next.js"],
+    "email":"mailto:you@domain.com"
+  }
+  </script>
+</head>
+<body class="bg-bg text-white selection:bg-brand-500/30 selection:text-white">
+
+  <!-- NAV -->
+  <header class="fixed inset-x-0 top-0 z-50">
+    <div class="mx-auto max-w-7xl px-4">
+      <div class="mt-4 flex items-center justify-between rounded-2xl border border-white/10 bg-black/40 glass px-4 py-3">
+        <a href="#home" class="font-semibold tracking-tight">Asad Sakhi<span class="text-brand-500">.</span></a>
+        <nav class="hidden gap-6 text-sm text-soft md:flex">
+          <a href="#work" class="hover:text-white">Work</a>
+          <a href="#services" class="hover:text-white">Services</a>
+          <a href="#skills" class="hover:text-white">Skills</a>
+          <a href="#process" class="hover:text-white">Process</a>
+          <a href="#pricing" class="hover:text-white">Pricing</a>
+          <a href="#faq" class="hover:text-white">FAQ</a>
+          <a href="#contact" class="hover:text-white">Contact</a>
+        </nav>
+        <div class="flex items-center gap-3">
+<a href="https://calendly.com/asadansari9086/30min" 
+   target="_blank" 
+   rel="noopener" 
+   class="hidden rounded-full bg-brand-500 px-4 py-2 text-sm font-medium hover:bg-brand-600 md:inline-block">
+   Book a Call
+</a>
+          <button id="themeBtn" aria-label="Toggle theme" class="rounded-full border border-white/10 p-2 text-soft hover:text-white">🌙</button>
+          <button id="menuBtn" class="md:hidden" aria-label="Menu">☰</button>
+        </div>
+      </div>
+    </div>
+    <div id="mobileNav" class="mx-auto hidden max-w-7xl px-4 md:hidden">
+      <div class="mt-2 rounded-2xl border border-white/10 bg-black/60 glass p-4 text-soft">
+        <a href="#work" class="block py-2">Work</a>
+        <a href="#services" class="block py-2">Services</a>
+        <a href="#skills" class="block py-2">Skills</a>
+        <a href="#process" class="block py-2">Process</a>
+        <a href="#pricing" class="block py-2">Pricing</a>
+        <a href="#faq" class="block py-2">FAQ</a>
+        <a href="#contact" class="block py-2">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="relative isolate pt-36">
+    <div class="absolute inset-0 -z-10 bg-[radial-gradient(60%_50%_at_50%_0%,rgba(249,115,22,.20),transparent_60%)]"></div>
+    <div class="mx-auto max-w-7xl px-6">
+      <div class="grid items-center gap-10 md:grid-cols-2">
+        <div>
+          <p class="mb-3 inline-flex items-center gap-2 rounded-full border border-brand-500/30 bg-brand-500/10 px-3 py-1 text-xs text-soft">Available for new projects.</p>
+          <h1 class="text-4xl font-extrabold tracking-tight md:text-6xl">Web Developer & <span class="text-brand-500">AI Automation</span> Specialist</h1>
+          <p class="mt-4 max-w-xl text-soft">I build fast, scalable websites and time‑saving automations for eCommerce and SaaS startups. From WordPress/Laravel to AI chatbots and n8n workflows — ship sooner, grow faster.</p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="#work" class="rounded-full bg-white px-5 py-2 text-sm font-semibold text-black shadow-glow">See Projects</a>
+            <a href="#contact" class="rounded-full border border-white/15 px-5 py-2 text-sm text-soft hover:text-white">Get a Quote</a>
+          </div>
+          <div class="mt-6 flex items-center gap-6 text-soft">
+<!-- Social icons -->
+<div class="mt-6 flex items-center gap-6 text-soft">
+  <!-- LinkedIn -->
+  <a href="https://www.linkedin.com/in/asad-ansari-dev902" class="hover:text-white" aria-label="LinkedIn">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V24h-4V8zm7.5 0h3.8v2.2h.1c.5-.95 1.75-2 3.6-2 3.85 0 4.56 2.5 4.56 5.7V24h-4v-8.4c0-2-.04-4.6-2.8-4.6-2.8 0-3.2 2.2-3.2 4.5V24h-4V8z"/>
+    </svg>
+  </a>
+
+  <!-- GitHub -->
+  <a href="http://github.com/ASAD1298" class="hover:text-white" aria-label="GitHub">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M12 .5C5.73.5.5 5.73.5 12c0 5.1 3.29 9.41 7.86 10.94.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.53-1.35-1.3-1.71-1.3-1.71-1.07-.73.08-.72.08-.72 1.18.08 1.8 1.21 1.8 1.21 1.05 1.8 2.74 1.28 3.41.98.11-.76.41-1.28.74-1.58-2.55-.29-5.23-1.28-5.23-5.72 0-1.26.45-2.28 1.2-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18.92-.26 1.9-.39 2.88-.4.98.01 1.96.14 2.88.4 2.21-1.49 3.18-1.18 3.18-1.18.63 1.58.23 2.75.11 3.04.75.81 1.2 1.83 1.2 3.09 0 4.45-2.69 5.43-5.25 5.71.42.36.8 1.1.8 2.22 0 1.6-.01 2.89-.01 3.28 0 .31.21.67.8.55A10.51 10.51 0 0023.5 12c0-6.27-5.23-11.5-11.5-11.5z"/>
+    </svg>
+  </a>
+
+  <!-- Email -->
+  <a href="mailto:asad.ansari.asadansari9086@gmail.com" class="hover:text-white" aria-label="Email">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M20 4H4C2.89 4 2 .89 2 2v20c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V6c0-1.11-.89-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+    </svg>
+  </a>
+</div>
+
+          </div>
+        </div>
+        <div class="relative">
+          <div class="mx-auto aspect-square w-64 overflow-hidden rounded-3xl border border-white/10 bg-card shadow-xl md:w-80">
+            <!-- TODO: Replace with your headshot -->
+            <img src="portfolioimg.png" alt="Asad Ansari" class="h-full w-full object-cover" />
+          </div>
+          <div class="absolute -bottom-6 -left-6 hidden rounded-2xl border border-white/10 bg-card/70 p-4 text-xs text-soft backdrop-blur md:block">
+            <p>✅ 100% Manual Work — No bots</p>
+            <p>⚙️ n8n, Zapier, Make Integrations</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <section class="mt-14">
+    <div class="mx-auto max-w-7xl px-6">
+      <div class="rounded-2xl border border-white/10 bg-card/60 p-4 glass">
+        <p class="mb-4 text-center text-xs uppercase tracking-widest text-soft">Trusted by</p>
+        <div class="grid-auto-fit place-items-center text-soft">
+          <span>SaaS Owners</span><span>eCommerce Stores</span><span>Laravel Apps</span><span>WordPress SMEs</span><span>n8n Workflows</span><span>AI Chatbot Users</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work" class="relative mt-20">
+    <div class="mx-auto max-w-7xl px-6">
+      <div class="mb-8 flex items-end justify-between gap-6">
+        <div>
+          <h2 class="text-2xl font-bold md:text-3xl">Featured Work</h2>
+          <p class="text-soft">Real projects that improved conversions and saved hours.</p>
+        </div>
+        <a href="#contact" class="hidden rounded-full border border-white/15 px-4 py-2 text-sm text-soft hover:text-white md:inline-block">Start a project</a>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-2">
+        <!-- PROJECT CARD 1 -->
+   <article class="fade-up group overflow-hidden rounded-2xl border border-white/10 bg-card">
+  <div class="relative">
+    <img src="lawdrobe.png" alt="Project screenshot" class="h-60 w-full object-cover transition duration-500 group-hover:scale-[1.03]"/>
+    <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+    <div class="absolute bottom-3 left-3 text-xs">
+      <span class="rounded-full bg-black/60 px-2 py-1 text-white">eCommerce</span>
+      <span class="rounded-full bg-black/60 px-2 py-1 text-white">Automation</span>
+    </div>
+  </div>
+  <div class="p-5">
+    <h3 class="text-lg font-semibold">eCommerce Store Growth</h3>
+    <p class="mt-1 line-clamp-3 text-soft">
+      Redesigned theme, added upsells, and built n8n flows for inventory sync & order notifications. 
+      +32% checkout CTR, 12h/week saved.
+    </p>
+    <div class="mt-4 flex items-center gap-3">
+      <!-- Live link -->
+      <a href="https://lawdrobe.com" target="_blank" rel="noopener noreferrer"
+         class="rounded-full bg-white px-4 py-1.5 text-xs font-semibold text-black">
+        Live
+      </a>
+      
+      <a href="#" class="text-xs text-soft underline underline-offset-4">Case study</a>
+    </div>
+  </div>
+</article>
+
+
+        <!-- PROJECT CARD 2 -->
+        <article class="fade-up group overflow-hidden rounded-2xl border border-white/10 bg-card">
+          <div class="relative">
+            <img src="https://images.unsplash.com/photo-1607706189992-eae578626c86?q=80&w=1200&auto=format&fit=crop" alt="Project screenshot" class="h-60 w-full object-cover transition duration-500 group-hover:scale-[1.03]"/>
+            <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+            <div class="absolute bottom-3 left-3 text-xs">
+              <span class="rounded-full bg-black/60 px-2 py-1 text-white">Laravel</span>
+              <span class="rounded-full bg-black/60 px-2 py-1 text-white">SaaS</span>
+            </div>
+          </div>
+          <div class="p-5">
+            <h3 class="text-lg font-semibold">Healthcare Billing Portal</h3>
+            <p class="mt-1 line-clamp-3 text-soft">Built a secure multi‑tenant billing system (Laravel + Livewire). Role‑based access, Stripe billing, dashboards. Time‑to‑invoice ↓ 64%.</p>
+            <div class="mt-4 flex items-center gap-3">
+              <a href="#" class="rounded-full bg-white px-4 py-1.5 text-xs font-semibold text-black">Live</a>
+              <a href="#" class="text-xs text-soft underline underline-offset-4">Case study</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT CARD 3 -->
+ <article class="fade-up group overflow-hidden rounded-2xl border border-white/10 bg-card">
+  <div class="relative">
+    <img src="thesolitons.jpg" alt="Project screenshot" class="h-60 w-full object-cover transition duration-500 group-hover:scale-[1.03]"/>
+    <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+    <div class="absolute bottom-3 left-3 text-xs">
+      <span class="rounded-full bg-black/60 px-2 py-1 text-white">WordPress</span>
+      <span class="rounded-full bg-black/60 px-2 py-1 text-white">Elementor</span>
+    </div>
+  </div>
+  <div class="p-5">
+    <h3 class="text-lg font-semibold">SME Website Revamp</h3>
+    <p class="mt-1 line-clamp-3 text-soft">
+      Migrated to lightweight theme, improved Core Web Vitals, and connected CRM/HubSpot. 
+      +48% organic traffic in 60 days.
+    </p>
+    <div class="mt-4 flex items-center gap-3">
+      <!-- Open site in new tab -->
+      <a href="https://thesolitons.com" target="_blank" rel="noopener noreferrer"
+         class="rounded-full bg-white px-4 py-1.5 text-xs font-semibold text-black">
+        Live
+      </a>
+      
+      <a href="#" class="text-xs text-soft underline underline-offset-4">Case study</a>
+    </div>
+  </div>
+</article>
+
+
+        <!-- PROJECT CARD 4 -->
+        <article class="fade-up group overflow-hidden rounded-2xl border border-white/10 bg-card">
+          <div class="relative">
+            <img src="make.jpg" alt="Project screenshot" class="h-60 w-full object-cover transition duration-500 group-hover:scale-[1.03]"/>
+            <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+            <div class="absolute bottom-3 left-3 text-xs">
+              <span class="rounded-full bg-black/60 px-2 py-1 text-white">make.com</span>
+              <span class="rounded-full bg-black/60 px-2 py-1 text-white">API</span>
+            </div>
+          </div>
+          <div class="p-5">
+            <h3 class="text-lg font-semibold">Automation Hub</h3>
+            <p class="mt-1 line-clamp-3 text-soft">Google Forms submissions are captured, parsed, and enriched with OpenAI. The results are then routed to update two Google Sheets and notify teams via Email and Slack.</p>
+            <div class="mt-4 flex items-center gap-3">
+              <a href="#" class="rounded-full bg-white px-4 py-1.5 text-xs font-semibold text-black">Live</a>
+              <a href="#" class="text-xs text-soft underline underline-offset-4">Case study</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="mt-8 text-center text-sm text-soft">
+        Want your project featured here? <a class="text-white underline underline-offset-4" href="#contact">Let's talk →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="mt-24">
+    <div class="mx-auto max-w-7xl px-6">
+      <h2 class="mb-8 text-2xl font-bold md:text-3xl">What I Do</h2>
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="fade-up rounded-2xl border border-white/10 bg-card p-6">
+          <h3 class="text-lg font-semibold">Websites & eCommerce</h3>
+          <p class="mt-2 text-soft">WordPress, Laravel/Next.js. Fast, SEO‑ready, conversion‑focused.</p>
+          <ul class="mt-4 list-inside list-disc text-sm text-soft">
+            <li>Theme dev & page‑speed</li>
+            <li>Checkout optimizations</li>
+            <li>Payment, subscriptions</li>
+          </ul>
+        </div>
+        <div class="fade-up rounded-2xl border border-white/10 bg-card p-6">
+          <h3 class="text-lg font-semibold">AI Chatbots for SaaS</h3>
+          <p class="mt-2 text-soft">Custom AI chatbots for SaaS owners using <a href="https://bitchatbot.io/" target="_blank" rel="noopener" class="text-brand-500 underline">bitchatbot.io</a>. Boost support & conversions.</p>
+          <ul class="mt-4 list-inside list-disc text-sm text-soft">
+            <li>24/7 customer support</li>
+            <li>Lead qualification</li>
+            <li>Integration with your stack</li>
+          </ul>
+        </div>
+        <div class="fade-up rounded-2xl border border-white/10 bg-card p-6">
+          <h3 class="text-lg font-semibold">Automation & Workflows</h3>
+          <p class="mt-2 text-soft">n8n, Zapier, custom APIs. Remove manual tasks and errors.</p>
+          <ul class="mt-4 list-inside list-disc text-sm text-soft">
+            <li>CRM & email flows</li>
+            <li>Data enrichment</li>
+            <li>Back‑office sync</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="mt-24">
+    <div class="mx-auto max-w-7xl px-6">
+      <h2 class="mb-8 text-2xl font-bold md:text-3xl">Stack & Tools</h2>
+      <div class="grid-auto-fit">
+        <div class="rounded-xl border border-white/10 bg-card p-4 text-sm text-soft">WordPress</div>
+        <div class="rounded-xl border border-white/10 bg-card p-4 text-sm text-soft">Laravel</div>
+        <div class="rounded-xl border border-white/10 bg-card p-4 text-sm text-soft">PHP</div>
+        <div class="rounded-xl border border-white/10 bg-card p-4 text-sm text-soft">Tailwind</div>
+        <div class="rounded-xl border border-white/10 bg-card p-4 text-sm text-soft">Next.js</div>
+        <div class="rounded-xl border border-white/10 bg-card p-4 text-sm text-soft">React</div>
+        <div class="rounded-xl border border-white/10 bg-card p-4 text-sm text-soft">AI Chatbots</div>
+        <div class="rounded-xl border border-white/10 bg-card p-4 text-sm text-soft">n8n / Zapier</div>
+        <div class="rounded-xl border border-white/10 bg-card p-4 text-sm text-soft">MySQL / MongoDB</div>
+        <div class="rounded-xl border border-white/10 bg-card p-4 text-sm text-soft">AWS / Vercel</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" class="mt-24">
+    <div class="mx-auto max-w-7xl px-6">
+      <h2 class="mb-8 text-2xl font-bold md:text-3xl">How We Work (4 Steps)</h2>
+      <ol class="grid gap-6 md:grid-cols-4">
+        <li class="rounded-2xl border border-white/10 bg-card p-5 text-soft"><span class="text-white">1) Discover</span><br>Goals, scope, budget.</li>
+        <li class="rounded-2xl border border-white/10 bg-card p-5 text-soft"><span class="text-white">2) Design</span><br>Wireframes → UI.</li>
+        <li class="rounded-2xl border border-white/10 bg-card p-5 text-soft"><span class="text-white">3) Build</span><br>Dev, QA, iterate.</li>
+        <li class="rounded-2xl border border-white/10 bg-card p-5 text-soft"><span class="text-white">4) Launch</span><br>Handover & support.</li>
+      </ol>
+    </div>
+  </section>
+
+ 
+
+  <!-- CTA / RESUME -->
+  <section class="mt-24">
+    <div class="mx-auto max-w-7xl px-6">
+      <div class="grid items-center gap-6 rounded-2xl border border-white/10 bg-gradient-to-r from-card to-card/60 p-6 md:grid-cols-[1.2fr_.8fr]">
+        <div>
+          <h3 class="text-2xl font-semibold">Let's build something great</h3>
+          <p class="mt-1 text-soft">Send a brief, and I'll reply with timeline & fixed quote.</p>
+          <div class="mt-4 flex flex-wrap gap-3">
+            <a href="#contact" class="rounded-full bg-brand-500 px-5 py-2 text-sm font-semibold hover:bg-brand-600">Start a project</a>
+            <a href="/Asad-Ansari-Resume.pdf" class="rounded-full border border-white/15 px-5 py-2 text-sm text-soft hover:text-white">Download CV</a>
+          </div>
+        </div>
+        <ul class="text-sm text-soft">
+          <li>✅ 7+ years experience</li>
+          <li>✅ 25+ happy clients</li>
+          <li>✅ Available ~15–20 hrs/week</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+    <!-- PRICING -->
+  <section id="pricing" class="mt-24">
+    <div class="mx-auto max-w-7xl px-6">
+      <h2 class="mb-2 text-2xl font-bold md:text-3xl text-center">Our Services.</h2>
+      <p class="mb-8 text-center text-soft">Early Bird Deal: <span class="text-brand-500 font-semibold">45% off</span> for the first 50 customers <span class="text-white">(Only 9 remaining!)</span></p>
+
+      <div class="grid gap-6 md:grid-cols-2">
+        <!-- Nine Week -->
+        <div class="rounded-2xl border border-white/10 bg-card p-6 flex flex-col">
+          <h3 class="text-brand-500 font-semibold mb-2">Nine Week</h3>
+          <p class="text-3xl font-bold">$5,000 <span class="text-soft line-through text-xl">$9,000</span></p>
+          <p class="mt-2 text-soft text-sm">For startups looking to launch quickly with essential features in just nine weeks.</p>
+          <ul class="mt-4 text-sm text-soft space-y-1">
+            <li>✅ Guaranteed MVP in Nine Weeks</li>
+            <li>✅ Basic Project Management</li>
+            <li>✅ 1 Senior Frontend + 1 Senior Backend</li>
+            <li>✅ Limited QA Support</li>
+            <li>✅ 1 Revision Post-Launch</li>
+            <li>✅ Basic Support for 30 Days</li>
+          </ul>
+          <div class="mt-6 text-center font-mono text-sm">⏳ 00:00:00:00 remaining</div>
+          <a href="#contact" class="mt-4 rounded-xl border border-white/20 px-5 py-3 text-center text-sm hover:bg-white hover:text-black">Book a Free Call</a>
+        </div>
+
+        <!-- Six Week -->
+        <div class="rounded-2xl border border-white/10 bg-gradient-to-b from-card to-card/60 p-6 flex flex-col shadow-glow">
+          <h3 class="text-brand-500 font-semibold mb-2">Six Week</h3>
+          <p class="text-3xl font-bold">$7,000 <span class="text-soft line-through text-xl">$12,000</span></p>
+          <p class="mt-2 text-soft text-sm">Full-scale MVP development, connecting you with your target audience in just six weeks.</p>
+          <ul class="mt-4 text-sm text-soft space-y-1">
+            <li>✅ Guaranteed MVP in Six Weeks</li>
+            <li>✅ Full-Service Management</li>
+            <li>✅ 2 Senior Frontend + 2 Senior Backend</li>
+            <li>✅ 1 Lead UX/UI Designer</li>
+            <li>✅ 1 QA Specialist</li>
+            <li>✅ Ongoing Support</li>
+          </ul>
+          <div class="mt-6 text-center font-mono text-sm">⏳ 00:00:00:00 remaining</div>
+          <a href="#contact" class="mt-4 rounded-xl bg-brand-500 px-5 py-3 text-center text-sm font-semibold hover:bg-brand-600">Book a Free Call</a>
+        </div>
+      </div>
+
+      <div class="mt-6 grid gap-6 md:grid-cols-2">
+        <!-- Design Only -->
+        <div class="rounded-2xl border border-white/10 bg-card p-6 flex flex-col">
+          <h3 class="text-brand-500 font-semibold mb-2">Design-Only Package</h3>
+          <p class="text-3xl font-bold">$2,000</p>
+          <p class="mt-2 text-soft text-sm">Ideal for startups looking to launch with polished, user-friendly designs.</p>
+          <a href="#contact" class="mt-6 rounded-xl border border-white/20 px-5 py-3 text-center text-sm hover:bg-white hover:text-black">Book a Free Call</a>
+        </div>
+
+        <!-- AI Chatbot Service -->
+        <div class="rounded-2xl border border-white/10 bg-card p-6 flex flex-col">
+          <h3 class="text-brand-500 font-semibold mb-2">AI Chatbot for SaaS</h3>
+          <p class="text-3xl font-bold">Custom Pricing</p>
+          <p class="mt-2 text-soft text-sm">AI-powered chatbots for SaaS owners using bitchatbot.io. Automate support, qualify leads, boost conversions.</p>
+          <ul class="mt-4 text-sm text-soft space-y-1">
+            <li>✅ Custom chatbot trained on your data</li>
+            <li>✅ 24/7 automated customer support</li>
+            <li>✅ Lead qualification & routing</li>
+            <li>✅ Integration with your tech stack</li>
+            <li>✅ Analytics & performance tracking</li>
+          </ul>
+          <a href="https://bitchatbot.io/" target="_blank" rel="noopener" class="mt-6 rounded-xl bg-white px-5 py-3 text-center text-sm font-semibold text-black hover:bg-soft/30">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="mt-24">
+    <div class="mx-auto max-w-4xl px-6">
+      <h2 class="mb-8 text-2xl font-bold md:text-3xl text-center">Our Faqs.</h2>
+      <p class="text-soft text-center mb-6">The most common questions we get asked.</p>
+      <div class="space-y-4">
+        <!-- FAQ item -->
+        <details class="rounded-xl border border-white/10 bg-card p-4">
+          <summary class="cursor-pointer font-medium">What happens after you deliver the MVP?</summary>
+          <p class="mt-2 text-sm text-soft">We'll discuss next steps: user testing, feedback, and planning for further iterations. Post-launch support is included.</p>
+        </details>
+        <details class="rounded-xl border border-white/10 bg-card p-4">
+          <summary class="cursor-pointer font-medium">How do you build a product in just six weeks?</summary>
+          <p class="mt-2 text-sm text-soft">Through agile methodology, focused scope, and constant communication to prioritize essential features only.</p>
+        </details>
+        <details class="rounded-xl border border-white/10 bg-card p-4">
+          <summary class="cursor-pointer font-medium">Can you integrate an AI chatbot into my existing SaaS?</summary>
+          <p class="mt-2 text-sm text-soft">Yes! We specialize in integrating AI chatbots into existing platforms using bitchatbot.io, connecting with your CRM, knowledge base, and support systems.</p>
+        </details>
+        <details class="rounded-xl border border-white/10 bg-card p-4">
+          <summary class="cursor-pointer font-medium">Are hosting costs and tools included?</summary>
+          <p class="mt-2 text-sm text-soft">Initial hosting & development tools for the build are included in project scope. Long-term hosting billed separately.</p>
+        </details>
+        <details class="rounded-xl border border-white/10 bg-card p-4">
+          <summary class="cursor-pointer font-medium">What kind of MVPs do you specialize in?</summary>
+          <p class="mt-2 text-sm text-soft">Web applications, SaaS platforms, and eCommerce solutions with minimum features to validate your idea.</p>
+        </details>
+        <details class="rounded-xl border border-white/10 bg-card p-4">
+          <summary class="cursor-pointer font-medium">Are there any hidden costs?</summary>
+          <p class="mt-2 text-sm text-soft">No — all costs are outlined upfront. Any external expenses are discussed and approved before work begins.</p>
+        </details>
+        <details class="rounded-xl border border-white/10 bg-card p-4">
+          <summary class="cursor-pointer font-medium">What payment methods do you accept?</summary>
+          <p class="mt-2 text-sm text-soft">Bank transfers, Stripe, and major online payment platforms.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CONTACT -->
+  <section id="contact" class="mt-24 mb-20">
+    <div class="mx-auto max-w-7xl px-6">
+      <h2 class="mb-6 text-2xl font-bold md:text-3xl">Contact</h2>
+      <div class="grid gap-6 md:grid-cols-2">
+        <form name="contact" method="POST" data-netlify="true" class="rounded-2xl border border-white/10 bg-card p-6">
+          <input type="hidden" name="form-name" value="contact">
+          <div class="grid gap-4">
+            <input name="name" required placeholder="Your name" class="rounded-xl border border-white/10 bg-black/40 px-4 py-3 outline-none placeholder:text-soft" />
+            <input name="email" required type="email" placeholder="Email" class="rounded-xl border border-white/10 bg-black/40 px-4 py-3 outline-none placeholder:text-soft" />
+            <input name="company" placeholder="Company / Store" class="rounded-xl border border-white/10 bg-black/40 px-4 py-3 outline-none placeholder:text-soft" />
+            <textarea name="message" required rows="5" placeholder="Tell me about your project…" class="rounded-xl border border-white/10 bg-black/40 px-4 py-3 outline-none placeholder:text-soft"></textarea>
+          </div>
+          <button class="mt-4 w-full rounded-xl bg-white px-5 py-3 font-semibold text-black">Send</button>
+          <p class="mt-3 text-center text-xs text-soft">Prefer email? <a class="underline" href="mailto:asadansari9086@gmail.com">asadansari9086@gmail.com</a></p>
+        </form>
+        <div class="rounded-2xl border border-white/10 bg-card p-6">
+          <h3 class="text-lg font-semibold">Project Fit</h3>
+          <ul class="mt-3 list-inside list-disc text-sm text-soft">
+            <li>Clear goal (launch, speed, automation)</li>
+            <li>Budget range set</li>
+            <li>Decision‑maker involved</li>
+          </ul>
+          <div class="mt-6 rounded-xl border border-white/10 bg-black/30 p-4 text-sm text-soft">
+            <p><span class="text-white">Email:</span> asadansari9086@gmail.com</p>
+            <p><span class="text-white">Contact:</span> +92 3280550695</p>
+            <p><span class="text-white">Location:</span> Karachi, PK · GMT+5</p>
+            <p><span class="text-white">Languages:</span> English, Urdu</p>
+            <p><span class="text-white">Response:</span> within 24h</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-t border-white/10 py-10 text-center text-soft">
+    <p>© <span id="y"></span> Asad Ansari. Built with Tailwind. <a href="#home" class="text-white">↑ Back to top</a></p>
+  </footer>
+
+  <script>
+    // Theme toggle
+    const themeBtn = document.getElementById('themeBtn');
+    themeBtn?.addEventListener('click',()=>{
+      document.documentElement.classList.toggle('dark');
+    });
+    // Mobile menu
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileNav = document.getElementById('mobileNav');
+    menuBtn?.addEventListener('click',()=> mobileNav.classList.toggle('hidden'));
+    // Reveal on scroll
+    const io = new IntersectionObserver((ents)=>{
+      ents.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('appear'); io.unobserve(e.target) } })
+    },{threshold:0.2});
+    document.querySelectorAll('.fade-up').forEach(el=>io.observe(el));
+    // Year
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
